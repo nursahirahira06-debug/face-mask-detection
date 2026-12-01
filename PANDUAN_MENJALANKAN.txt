@@ -1,0 +1,22 @@
+PANDUAN MENJALANKAN FACE MASK DETECTION
+
+1. Ekstrak file ZIP terlebih dahulu.
+2. Buka folder face_mask_project.
+3. Pastikan Python 3.10 atau 3.11 sudah terpasang di laptop.
+4. Klik dua kali file JALANKAN_APLIKASI.bat.
+5. Tunggu proses pemasangan library selesai. Proses pertama dapat cukup lama
+   dan membutuhkan koneksi internet karena model AI akan diunduh.
+6. Jika browser belum terbuka otomatis, buka alamat http://localhost:8501.
+7. Pilih "Upload gambar" untuk memasukkan foto JPG/PNG, atau pilih kamera.
+8. Tunggu analisis. Hasil akan menampilkan kotak pada wajah dan label prediksi.
+9. Untuk menghentikan aplikasi, kembali ke jendela hitam/terminal lalu tekan
+   Ctrl + C.
+
+CATATAN PENTING
+- Gunakan foto wajah yang jelas, tidak terlalu jauh, dan pencahayaan cukup.
+- Uji dengan foto memakai masker dan foto tanpa masker.
+- Ambil screenshot hasil asli dari aplikasi untuk dimasukkan ke laporan.
+- Jangan menuliskan hasil pengujian atau akurasi buatan. Isi laporan berdasarkan
+  hasil yang benar-benar muncul saat aplikasi diuji.
+- Jika muncul pesan error, foto layar error tersebut dan kirimkan agar dapat
+  diperiksa.
